@@ -1,0 +1,10 @@
+langchain==0.3.26
+langchain-community==0.3.26
+langgraph==0.2.34
+sentence-transformers==4.1.0
+chromadb==0.5.23
+streamlit==1.38.0
+pypdf==4.3.1
+python-dotenv==1.0.1
+beautifulsoup4==4.12.3
+requests==2.32.3

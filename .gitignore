@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+#secret
+.env
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Chroma / DB / Cache
+pdf_db/
+*.db
+*.sqlite
+*.log
+
+# Large files
+*.pdf
+*.pt
+*.bin
+*.h5
+*.ckpt
